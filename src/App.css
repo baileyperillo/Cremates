@@ -1,0 +1,82 @@
+/* #root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  
+  
+} */
+
+html, body, #root {
+  height: 100%;
+  margin: 0 auto;
+  padding: 0;
+  /* background-image: url('./images/background.jpg'); */
+  background-color: black;
+  
+  
+   /*background-color: #f0f0f0; or whatever background color you want */
+}
+
+/* .editpage {
+  background-color: #5E5E69;
+  
+}
+  */
+
+/* #root {
+  background-color: #5E5E69;
+} */
+
+/* .test { -- old background
+  background-color: #5E5E69;
+} */
+
+
+h1, h2, p{
+  color: white;
+}
+.title {
+  margin: 15px;
+}
+
+.summarywords {
+  color: black;
+  
+}
+.listSection {
+  background-color: #A7A7B0;
+  padding: 4px;
+}
+
+
+label {
+  color: red;
+}
+
+.submit-btn {
+  margin: 5px;
+}
+
+/* .edit-btn{
+  padding: 4px;
+  margin: 4px;
+  font-size: 8px;
+} */
+
+.edit-btn, .delete-btn {
+  margin: 4px;
+  font-size: 10px;
+}
+
+
+/* 
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+} */
+
+

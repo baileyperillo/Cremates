@@ -38,6 +38,7 @@ h1, h2, p{
 }
 .title {
   margin: 15px;
+  border-bottom: dotted;
 }
 
 .summarywords {

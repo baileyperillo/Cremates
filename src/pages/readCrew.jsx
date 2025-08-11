@@ -24,21 +24,17 @@ const readCrew = () => {
     fetchCrewmates();
   }, []);
 
-  //deleting crewmembers from summary
-  const deleteCrewmate = async (id) => {
-    const { error } = await supabase
-      .from('crewmates')
-      .delete()
-      .eq('id', id);
-
-    if (error) {
-      console.error('Error deleting crewmate:', error);
-    } else {
-      // Re-fetch the updated list
-      fetchCrewmates();
-    }
-  };
-
+  // //used for creating summary pages for each crewmate
+  // {crewmates.map((crewmate) => (
+  //   <div key={crewmate.id}>
+  //     <Link to={`/crew/${member.id}`} style={{ textDecoration: 'none', color: 'inherit' }}>
+  //     {/* used to create a link to summary page */}
+  //       <h3>{crewmate.name}</h3>
+  //     </Link>
+  //     <p>Color: {crewmate.color}</p>
+  //     {/* other summary info */}
+  //   </div>
+  // ))}
 
 
   return (
@@ -47,12 +43,17 @@ const readCrew = () => {
       <h2 align="center">Summary of Crewmates</h2>
       <div className = "listSection">
         <ul>
-          {crewmates.map((crewmate) => (
-            <li key={crewmate.id} className = "summarywords">
-              <strong>{crewmate.name}</strong> - {crewmate.color} - {crewmate.speed}
-              <Link  to={`/edit/${crewmate.id}`}>
-                <button className="edit-btn">Edit</button>
+          {crewmates.map((member) => (
+            <li key={member.id} style={{ marginBottom: 12 }}>
+              {/* make sure the route path matches your router: /crewmate/:id */}
+              <Link to={`/crewmate/${member.id}`} style={{ fontWeight: 'bold' }}>
+                {member.name}
               </Link>
+              <div>
+                Color: {member.color} · Speed: {member.speed}
+                {/* optional edit link */}
+                {' '}<Link to={`/edit/${member.id}`}><button>Edit</button></Link>
+              </div>
             </li>
           ))}
         </ul>

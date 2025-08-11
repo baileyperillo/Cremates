@@ -7,7 +7,7 @@ You can see the crewmates in the summary page. In the summary page, you have the
 edit button if you wanted change a feature of a crewmate. From there, you will be taken to an editing
 page, where you can edit the crewmate's name, speed, or color, or you can delete the crewmate all together.
 
-Time spent: 70
+Time spent: 75
 
 ## Required Features
 
@@ -27,7 +27,7 @@ The following **required** functionality is completed:
 - [x] **A previously created crewmate can be deleted from the crewmate list**
   - Using the edit form detailed in the previous _crewmates can be updated_ feature, there is a button that allows users to delete that crewmate
   - After deleting a crewmate, the crewmate should no longer be visible in the summary page
-  - [ ] **Each crewmate has a direct, unique URL link to an info page about them**
+  - [x] **Each crewmate has a direct, unique URL link to an info page about them**
     - Clicking on a crewmate in the summary page navigates to a detail page for that crewmate
     - The detail page contains extra information about the crewmate not included in the summary page
     - Users can navigate to to the edit form from the detail page
@@ -49,7 +49,10 @@ The following **additional** features are implemented:
 * [ ] List anything else that you added to improve the site's functionality!
 
 ## Video Walkthrough
+Final
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/1gaKrul"  ><a href="//imgur.com/a/1gaKrul">Codepath WEB102 - Crewmates</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
+First commit
 <blockquote class="imgur-embed-pub" lang="en" data-id="a/hFd2BuR"  ><a href="//imgur.com/a/hFd2BuR">Codepath WEB102 - Crewmates</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 Here's a walkthrough of implemented user stories:
